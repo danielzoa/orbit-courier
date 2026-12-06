@@ -6,11 +6,13 @@ Built by [Daniel Dornelles Avramidis](https://github.com/danielzoa), an independ
 
 [How to play](#how-to-play) · [Run locally](#run-locally) · [Code map](#code-map) · [Contributing](CONTRIBUTING.md) · [Português](#em-português)
 
+![The Vesper Post introduction with the illustrated stamp and play button](docs/vesper-introduction.webp)
+
 ## The idea
 
 Deliver mail around Vesper with a single action: tap at the right moment to dock and reverse direction. A narrow timing window turns a small control scheme into a game of rhythm and precision.
 
-The game lives in one `index.html`: HTML Canvas rendering, vanilla JavaScript, an embedded planet image, and synthesized Web Audio. There is no package installation or build step.
+The home page introduces the route and links to [the flight deck](play.html). The game lives in one `play.html`: HTML Canvas rendering, vanilla JavaScript, an embedded planet image, and synthesized Web Audio. There is no package installation or build step.
 
 ## How to play
 
@@ -41,11 +43,11 @@ For a consistent local origin, optionally serve the folder with Python 3:
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:8000. The game uses a portrait 480 × 800 canvas scaled to the viewport.
+Open http://127.0.0.1:8000/ for the introduction or http://127.0.0.1:8000/play.html to launch directly. The game uses a portrait 480 × 800 canvas scaled to the viewport.
 
 ## Code map
 
-| Location in `index.html` | Responsibility |
+| Location in `play.html` | Responsibility |
 |---|---|
 | HTML and CSS | Portrait stage, focus target, canvas, and live status text |
 | `act()` | Input, delivery timing, direction changes, scoring |
@@ -78,4 +80,4 @@ No project license file is currently included. Public source visibility does not
 
 Orbit Courier é um jogo de entregas orbitais controlado por um único botão. Toque no arco verde para entregar e inverter a direção; acerte o centro dourado para aumentar o combo. O recorde fica salvo no navegador.
 
-Para jogar localmente, abra `index.html` ou use o servidor Python acima. O projeto reúne desenho em Canvas, controles por toque e teclado, efeitos sonoros e pontuação em um único arquivo.
+Abra `index.html` para conhecer o jogo e toque em **Jogar agora** para abrir a partida. Para entrar direto no painel de voo, abra `play.html`. O projeto reúne desenho em Canvas, controles por toque e teclado, efeitos sonoros e pontuação em um único arquivo.
